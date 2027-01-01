@@ -16,18 +16,23 @@ För att gå med i ligan så behöver du @a en organistör i sign-up kanalen i S
 Ligan är uppdelad på fem rundor, likt följande:
 
 - Februari
+
 1000pts, Skirmish
 
 - Mars
+
 1250pts, Skirmish
 
 - April
+
 1500pts, Standard engagement
 
 - Maj
+
 1750pts, Standard engagement
 
 - Juni
+
 2000pts, Standard engagement
 
 ## Listor
