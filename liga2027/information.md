@@ -38,7 +38,7 @@ För att skapa en enkel inkörsport till spelet kommer listorna som du som spela
 
 Runda ett på 1000pts och runda två på 1250pts kommer använda Skirmish varianten på ett 3x3 bräde. Medans runda tre till fem från 1500pts och uppåt kommer spelas på den fullskaliga Standard varianten av uppdrag på ett fullskaligt bord. Manatorsken har en fullskalig Starcraft matta om man inte själv har något bra sätt att få rätt mått på sitt bräde.
 
-## Terräng
+## Terräng (WIP)
 behöver beskriva med ord hur man bygger ett bra bräde, ge exempel
 
 ## Matchning
@@ -60,7 +60,7 @@ Varje supply värt av figurer du målar och sen lägger upp i Starcraft TMG Skar
 
 Detta innebär att absoluta max ligapoäng en spelare skulle kunna få är 60, där 50 är matcher och 10 är hobby. Mycket mer troligt är att matcher ofta är ganska jämna, så även om en spelare vinner fem raka matcher så kanske det bara representerar 15-20 matchpoäng. Att lägga lite tid och måla sina gubbar kan med andra ord bidra väldigt mycket.
 
-## Speldagar och avslut/final
+## Speldagar och avslut/final (WIP)
 speldagar frågetecken
 
 information kommer
