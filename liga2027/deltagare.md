@@ -1,3 +1,3 @@
-Namn, Faktion, Stad\
-Exempel Exempelsson, Xel'naga, Stadby\
-Mikael B, Protoss, Skara
+Namn, Discord, Faktion, Stad 
+Exempel Exempelsson, amon1337, Xel'naga, Stadby\
+Mikael B, \_mupz\_, Protoss, Skara
