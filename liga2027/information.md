@@ -56,9 +56,11 @@ Efter varje match behöver någon av spelarna rapportera resultatet i resultat-k
 Ligans vinnare efter fem rundor kommer avgöras av liga poäng. Dessa kommer man få delvis av att spela matcher men också av att bygga och måla figurer.
 
 - Matchpoäng
+
 Vinnaren av en match kommer få matchpoäng likt så mycket hon eller han vann med, upp till en gräns av 10. Nästan alla uppdrag i Starcraft TMG avslutas direkt när en spelare ligger 10 poäng över sin motståndare.
 
 - Hobbypoäng
+
 Varje supply värt av figurer du målar och sen lägger upp i Starcraft TMG Skaraborg hobby kanalen och @ar en liga organisatör ger dig ett hobby poäng. Detta upp till en gräns av 10. Så att måla 9 Marines kommer ge dig två hobbypoäng medans att måla Kerrigan är värt ett.
 
 Detta innebär att absoluta max ligapoäng en spelare skulle kunna få är 60, där 50 är matcher och 10 är hobby. Mycket mer troligt är att matcher ofta är ganska jämna, så även om en spelare vinner fem raka matcher så kanske det bara representerar 15-20 matchpoäng. Att lägga lite tid och måla sina gubbar kan med andra ord bidra väldigt mycket.
