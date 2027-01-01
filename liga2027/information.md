@@ -60,7 +60,7 @@ Varje supply värt av figurer du målar och sen lägger upp i Starcraft TMG Skar
 
 Detta innebär att absoluta max ligapoäng en spelare skulle kunna få är 60, där 50 är matcher och 10 är hobby. Mycket mer troligt är att matcher ofta är ganska jämna, så även om en spelare vinner fem raka matcher så kanske det bara representerar 15-20 matchpoäng. Att lägga lite tid och måla sina gubbar kan med andra ord bidra väldigt mycket.
 
-## Avslut/final
+## Speldagar och avslut/final
 speldagar frågetecken
 
 information kommer
