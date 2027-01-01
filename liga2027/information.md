@@ -7,7 +7,7 @@ Målade figurer är ej ett krav, men hobbydelen är viktigt om man suktar efter 
 
 Ligan är till för att alla ska ha det trevligt och kul. Alla förväntas vara snälla och trevliga emot sina motståndare.
 
-Denna liga organiseras i smått samarbete med Manatorsk i Skövde, men är fristående. Om det finns frågor eller något behöver flaggas upp så är det till liga-organistörer man bör vända sig, inte till Manatorskens personal.
+Denna liga organiseras i smått samarbete med Manatorsk i Skövde, men är fristående. Om det finns frågor eller något behöver flaggas upp så är det till liga-organisatörer man bör vända sig, inte till Manatorskens personal.
 
 ## Sign-up
 För att gå med i ligan så behöver du @a admin-teamet eller en organisatör i sign-up kanalen i Starcraft TMG Skaraborg Discorden. Du behöver ha med ditt namn (första bokstaven på efternamn räcker så länge det inte krockar), vilken ras du tänker spela samt vilken stad du bor i. Det förväntas att alla spelare i ligan kan ta sig till Skaraborg och spela matcher däromkring. Det är helt OK att hoppa med i ligan efter att den har startat, skriv till arrangörer.
