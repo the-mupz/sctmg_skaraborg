@@ -67,10 +67,11 @@ Detta innebär att absoluta max ligapoäng en spelare skulle kunna få är 60, d
 
 ## Avslut/final
 speldagar frågetecken
+
 information kommer
 
 ## Organisatörer/Admin-teamet
-Borg (Discord: _mupz_)
+Borg (Discord: \_mupz\_)
 
 Jesper (Discord: radune)
 
