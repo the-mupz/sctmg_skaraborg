@@ -76,5 +76,7 @@ Jesper (Discord: radune)
 
 Ljudvåg ( Discord: migraine242)
 
+Länk till Discorden: https://discord.gg/ShWerUV8Gf
+
 ## Differanser jämtemot Archons officiella turnerningsdokument
 Denna liga är inte menad att vara blodig och iskall, utan vill istället vara ett bra sätt för nya spelare att komma in i vad som ändå är ett ganska bra och tillgängligt spel med mycket nostalgi-värde. Mycket som ligan exkluderar (så som uppdrags-draft, turneringspoäng, bland annat) kan säkert vara bra när man fått blodad tand, men målet här är att det ska vara så lätt att plocka upp som möjligt. Därav är inte Archons dokument något som liga organisatörerna har tagit hänsyn till.
