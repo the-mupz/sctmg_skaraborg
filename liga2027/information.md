@@ -71,7 +71,9 @@ information kommer
 
 ## Organisatörer/Admin-teamet
 Borg (Discord: _mupz_)
+
 Jesper (Discord: radune)
+
 Ljudvåg ( Discord: migraine242)
 
 ## Differanser jämtemot Archons officiella turnerningsdokument
