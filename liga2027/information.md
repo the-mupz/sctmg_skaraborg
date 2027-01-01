@@ -42,7 +42,7 @@ Runda ett på 1000pts och runda två på 1250pts kommer använda Skirmish varian
 behöver beskriva med ord hur man bygger ett bra bräde, ge exempel
 
 ## Matchning
-Liga-organistörer kommer matcha motståndare inför varje runda, senast den sista varje månad. Det är upp till varje enskild spelare att kontakta sin motståndare för att träffas och spela sin match.
+Liga-organisatörer kommer matcha motståndare inför varje runda, senast den sista varje månad. Det är upp till varje enskild spelare att kontakta sin motståndare för att träffas och spela sin match.
 
 ## Resultat
 Efter varje match behöver någon av spelarna rapportera resultatet i resultat-kanalen i Starcraft TMG Skaraborg discorden. Detta görs enklast genom att bara skriva Spelare A, poäng - Spelare B, poäng. Exempelvis: Alfred H. 24 - Maria A. 22 
