@@ -10,30 +10,20 @@ Ligan är till för att alla ska ha det trevligt och kul. Alla förväntas vara 
 Denna liga organiseras i smått samarbete med Manatorsk i Skövde, men är fristående. Om det finns frågor eller något behöver flaggas upp så är det till liga-organistörer man bör vända sig, inte till Manatorskens-personal.
 
 ## Sign-up
-För att gå med i ligan så behöver du @a en organistör i sign-up kanalen i Starcraft TMG Skaraborg Discorden. Du behöver ha med ditt namn (första bokstaven på efternamn räcker så länge det inte krockar), vilken ras du tänker spela samt vilken stad du bor i. Det förväntas att alla spelare i ligan kan ta sig till Skaraborg och spela matcher däromkring.
+För att gå med i ligan så behöver du @a en organistör i sign-up kanalen i Starcraft TMG Skaraborg Discorden. Du behöver ha med ditt namn (första bokstaven på efternamn räcker så länge det inte krockar), vilken ras du tänker spela samt vilken stad du bor i. Det förväntas att alla spelare i ligan kan ta sig till Skaraborg och spela matcher däromkring. Det är helt OK att hoppa med i ligan efter att den har startat, skriv till arrangörer.
 
 ## Schema
 Ligan är uppdelad på fem rundor, likt följande:
 
-- Februari
+- Februari: 1000pts, Skirmish
 
-1000pts, Skirmish
+- Mars: 1250pts, Skirmish
 
-- Mars
+- April: 1500pts, Standard engagement
 
-1250pts, Skirmish
+- Maj: 1750pts, Standard engagement
 
-- April
-
-1500pts, Standard engagement
-
-- Maj
-
-1750pts, Standard engagement
-
-- Juni
-
-2000pts, Standard engagement
+- Juni: 2000pts, Standard engagement
 
 ## Listor
 Inför varje runda behöver listor skickas in till organisatörer. Detta görs lättast via ett direktmeddelande på Discord. Plaintext, en pdf eller en kod från Archons officiella list-byggare funkar alla lika bra.
